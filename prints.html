@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prints — Tiva Tao</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="inner">
+  <div class="page">
+
+    <div class="top-bar">
+      <nav class="trail">
+      <a class="back" href="index.html">Tiva Tao</a>
+      <a class="crumb" href="other.html">Other</a>
+      </nav>
+    </div>
+
+    <h1>Prints</h1>
+    <p class="intro">
+    <!--
+      THE GALLERY
+      Each <figure> is one artwork. To add a work, copy a whole
+      <figure> ... </figure> block and change the image file name and caption.
+      The image files must be inside images/prints/
+
+      Three kinds of artwork:
+      1. ONE IMAGE: clicking opens it full screen.
+      2. SEVERAL VIEWS OF ONE WORK: add one line per extra view inside the
+         <figure>, like this (they stay hidden until the work is opened):
+            <a class="view" href="images/prints/01-b.jpg"></a>
+         In the full-screen viewer, ‹ › then go through all the views.
+      3. ITS OWN PROJECT PAGE: change the first href to a page name,
+            <a href="project-example.html">
+         and copy project-example.html to make that page.
+      Add class="wide" to a <figure> to make it fill a whole row.
+    -->
+    <div class="gallery four">
+      <figure>
+        <a href="images/prints/01.jpg"><img src="images/prints/01.jpg" alt="Prints work 1" loading="lazy"></a>
+        <figcaption><em>Stool</em>, 2023<br>Etching on rice paper, 8" × 5"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/02.jpg"><img src="images/prints/02.jpg" alt="Prints work 2" loading="lazy"></a>
+        <figcaption><em>Stool</em>, 2023<br>Etching on paper, 8" × 5.5"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/03.jpg"><img src="images/prints/03.jpg" alt="Prints work 3" loading="lazy"></a>
+        <figcaption><em>Rahula</em>, 2023<br>Etching on paper, 15" × 11"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/04.jpg"><img src="images/prints/04.jpg" alt="Prints work 4" loading="lazy"></a>
+        <figcaption><em>Offerings</em>, 2023<br>Etching on paper, 15" × 11"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/05.jpg"><img src="images/prints/05.jpg" alt="Dots 1" loading="lazy"></a>
+        <figcaption><em>Dots 1</em>, 2023<br>Woodcut relief on Stonehinge, 22" × 15"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/06.jpg"><img src="images/prints/06.jpg" alt="Dots 2" loading="lazy"></a>
+        <figcaption><em>Dots 2</em>, 2023<br>Woodcut relief on Stonehinge, 22" × 15"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/07.jpg"><img src="images/prints/07.jpg" alt="Distant Lovers" loading="lazy"></a>
+        <figcaption><em>Distant Lovers</em>, 2023<br>Lithography and screenprint on paper, 17" × 11"</figcaption>
+      </figure>
+      <figure>
+        <a href="images/prints/08.jpg"><img src="images/prints/08.jpg" alt="Her Crazy Hair" loading="lazy"></a>
+        <figcaption><em>Her Crazy Hair</em>, 2023<br>Lithography on paper, 36" × 36"</figcaption>
+      </figure>
+    </div>
+
+  </div>
+
+  <!-- full-screen viewer: click an artwork to see it full screen -->
+  <script src="lightbox.js"></script>
+</body>
+</html>
